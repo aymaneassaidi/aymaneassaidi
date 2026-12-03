@@ -8,7 +8,7 @@
 
 - 🏢 **Training & Organization:** Joepify
 - 💼 **LinkedIn:** https://www.linkedin.com/in/aymane-assaidi/
-- 🐙 **GitHub:** https://github.com/aymaneassaidicontact-alt
+- 🐙 **GitHub:** https://github.com/aymaneassaidi
 - ✉️ **Contact:** aymaneassaidi.contact@gmail.com
 
 ---
@@ -30,11 +30,11 @@ I am an **IT student** and **Web Developer** focused on building modern, respons
 
 ---
 
-## 🧠 Core Interests & Focus Areas
+## 🔑 Core Keywords & Focus Areas
 
-- 🌐 **Web Development:** Front-End Development, Back-End Development & Software Engineering
-- 🤖 **Artificial Intelligence:** AI Systems & Emerging Technologies
-- 🎨 **UI & Responsiveness:** HTML, CSS & JavaScript, Responsive Web Design & Problem Solving
+- `Web Development` • `Front-End Development` • `Back-End Development` • `Software Engineering`
+- `Artificial Intelligence (AI)` • `AI Systems` • `Emerging Technologies`
+- `HTML5` • `CSS3` • `Tailwind CSS` • `JavaScript` • `Responsive Web Design` • `Problem Solving` • `Continuous Learning`
 
 ---
 
