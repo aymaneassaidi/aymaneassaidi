@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi there, I'm Aymane Assaidi
 
-<!--
-**aymaneassaidi/aymaneassaidi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**🎓 IT Student | 💻 Web Developer | 🤖 AI Systems & Software Engineering**
 
-Here are some ideas to get you started:
+- 🏢 **Organization:** Joepify
+- 📍 **Location:** Nador, Oriental, Morocco
+- 💼 **LinkedIn:** https://www.linkedin.com/in/aymane-assaidi/
+- 🐙 **GitHub:** https://github.com/aymaneassaidicontact-alt
+- ✉️ **Contact:** aymaneassaidi.contact@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ✨ About Me
+
+I am an **IT student** and **Web Developer** focused on building modern, responsive, and user-friendly digital experiences using **HTML5**, **CSS3**, **Tailwind CSS**, and **JavaScript**. My interests span **Web Development**, **Front-End & Back-End Development**, **Software Engineering**, **Artificial Intelligence (AI)**, and practical problem solving.
+
+---
+
+## 🚀 Featured Projects
+
+- 🌸 **ELYRA BLOOMS** — Luxury floral & bespoke gifts storefront featuring category filtering, occasion tabs, a custom bouquet studio, and interactive bag & wishlist drawers.
+  - 🔗 **Live Demo:** https://elyrabloomsstore.netlify.app/
+- 💪 **IRON KING GYM** — Promotional bodybuilding landing page featuring a countdown timer, interactive macro & 90-day estimator, membership tiers, and promo modal.
+  - 🔗 **Live Demo:** https://iron-king-gym.netlify.app/
+
+---
+
+## 🧠 Core Interests & Focus Areas
+
+- 🌐 **Web Development:** Front-End Development, Back-End Development & Software Engineering
+- 🤖 **Artificial Intelligence:** AI Systems & Emerging Technologies
+- 🎨 **UI & Responsiveness:** HTML, CSS & JavaScript, Responsive Web Design & Problem Solving
+
+---
+
+## 🛠️ Tools & Workflow
+
+- **Front-End Stack:** HTML5, CSS3, Tailwind CSS, JavaScript
+- **Editor & Deployment:** Visual Studio Code, GitHub, Netlify
+
+---
+
+🌱 *Always learning. Always building. Always improving.*
