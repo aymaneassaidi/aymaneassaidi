@@ -1,9 +1,12 @@
-# 👋 Hi there, I'm Aymane Assaidi
+# 👋 Aymane Assaidi
 
 **🎓 IT Student | 💻 Web Developer | 🤖 AI Systems & Software Engineering**
 
-- 🏢 **Organization:** Joepify
-- 📍 **Location:** Nador, Oriental, Morocco
+📍 **Nador, Oriental, Morocco**
+
+---
+
+- 🏢 **Training & Organization:** Joepify
 - 💼 **LinkedIn:** https://www.linkedin.com/in/aymane-assaidi/
 - 🐙 **GitHub:** https://github.com/aymaneassaidicontact-alt
 - ✉️ **Contact:** aymaneassaidi.contact@gmail.com
@@ -18,6 +21,8 @@ I am an **IT student** and **Web Developer** focused on building modern, respons
 
 ## 🚀 Featured Projects
 
+- 🏃 **LEVELS RUN** — Contributed as a trainee with **Joepify** on this web project.
+  - 🔗 **Live Website:** https://levelsrun.nl/
 - 🌸 **ELYRA BLOOMS** — Luxury floral & bespoke gifts storefront featuring category filtering, occasion tabs, a custom bouquet studio, and interactive bag & wishlist drawers.
   - 🔗 **Live Demo:** https://elyrabloomsstore.netlify.app/
 - 💪 **IRON KING GYM** — Promotional bodybuilding landing page featuring a countdown timer, interactive macro & 90-day estimator, membership tiers, and promo modal.
