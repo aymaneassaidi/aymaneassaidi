@@ -63,7 +63,7 @@ Gaining practical exposure to professional workflows, collaboration, and the tec
 ## 🤝 Connect With Me
 
 - 💼 **LinkedIn:** [Aymane Assaidi](https://www.linkedin.com/in/aymane-assaidi/)
-- 💻 **GitHub:** [@aymaneassaidicontact-alt](https://github.com/aymaneassaidicontact-alt)
+- 💻 **GitHub:** [@aymaneassaidi](https://github.com/aymaneassaidi)
 - 📍 **Location:** Nador, Morocco
 
 ---
